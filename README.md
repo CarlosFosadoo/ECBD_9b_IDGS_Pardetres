@@ -1,20 +1,20 @@
 # ECBD_9b_IDGS_Pardetres
 Proyecto de clase con las practicas que se realizaran en equipo 
-# 📊 Práctica 01: Generación de Dataset Clínico Simulado
+#  Práctica 01: Generación de Dataset Clínico Simulado
 
-## 👤 Autor
+##  Autor
 
+Diego Tecorralco 
+y 
 Carlos Fosado
 
----
 
-## 🎯 Objetivo General
+##  Objetivo General
 
 Generar un dataset clínico simulado con información de **5,000 pacientes generales del estado de Puebla**, con el propósito de utilizarlo en prácticas posteriores de análisis de datos, visualización y modelos de clasificación supervisada.
 
----
 
-## 🧾 Descripción del Proyecto
+##  Descripción del Proyecto
 
 Este proyecto consiste en la creación de una base de datos ficticia con información clínica, demográfica y geográfica de pacientes.
 
@@ -27,18 +27,16 @@ El dataset incluye variables relacionadas con:
 * Factores de riesgo
 * Ubicación geográfica
 
----
 
 
-## 🧬 Contexto del Dataset
+##  Contexto del Dataset
 
 El dataset representa pacientes generales del estado de Puebla, México.
 
 Los datos son completamente simulados y fueron diseñados para imitar condiciones reales en el ámbito clínico.
 
----
 
-## 📋 Atributos del Dataset
+##  Atributos del Dataset
 
 Algunas de las variables incluidas son:
 
@@ -55,9 +53,8 @@ Algunas de las variables incluidas son:
 * Longitud
 * Riesgo cardiovascular
 
----
 
-## ⚙️ Reglas de Generación de Datos
+##  Reglas de Generación de Datos
 
 Se definieron rangos realistas para cada variable:
 
@@ -69,9 +66,8 @@ Se definieron rangos realistas para cada variable:
 
 Los valores fueron generados de forma aleatoria dentro de estos rangos para simular condiciones reales.
 
----
 
-## 🎯 Variable Objetivo
+##  Variable Objetivo
 
 Se definió la variable:
 
@@ -85,17 +81,15 @@ Clasificación multiclase:
 
 Esta variable será utilizada en prácticas posteriores de aprendizaje supervisado.
 
----
 
-## 🧪 Generación del Dataset
+##  Generación del Dataset
 
 El dataset fue generado utilizando Python (Pandas y funciones aleatorias), creando registros simulados de pacientes.
 
 Se construyó un total de **5,000 registros**.
 
----
 
-## 💾 Formato de Almacenamiento
+##  Formato de Almacenamiento
 
 El dataset se encuentra en formato:
 
@@ -103,9 +97,8 @@ El dataset se encuentra en formato:
 data/dataset_clinico.csv
 ```
 
----
 
-## 📊 Validación del Dataset
+##  Validación del Dataset
 
 Se realizaron las siguientes verificaciones:
 
@@ -117,9 +110,8 @@ Se realizaron las siguientes verificaciones:
 * ✔ Validación de rangos clínicos
 * ✔ Validación de datos geográficos (Puebla)
 
----
 
-## 📈 Análisis Exploratorio (EDA)
+##  Análisis Exploratorio (EDA)
 
 Se realizaron análisis básicos como:
 
@@ -128,9 +120,8 @@ Se realizaron análisis básicos como:
 * Conteo por categorías
 * Visualizaciones (histogramas y gráficas de barras)
 
----
 
-## ❤️ Distribución del Riesgo Cardiovascular
+##  Distribución del Riesgo Cardiovascular
 
 Se analizó la cantidad de pacientes por nivel de riesgo:
 
@@ -140,9 +131,8 @@ Se analizó la cantidad de pacientes por nivel de riesgo:
 
 Esto permite identificar tendencias dentro del dataset.
 
----
 
-## 🚀 Evidencias del Proyecto
+##  Evidencias del Proyecto
 
 El repositorio incluye:
 
@@ -152,9 +142,8 @@ El repositorio incluye:
 * Estructura organizada del proyecto
 * Commits progresivos
 
----
 
-## ⚠️ Nota Importante
+##  Nota Importante
 
 Este dataset es completamente simulado y fue creado únicamente con fines educativos.
 No representa datos reales de pacientes.
